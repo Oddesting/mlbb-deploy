@@ -1,3 +1,8 @@
-# Versi persis diambil dari Colab. Jalankan:  pip install -r requirements.txt
-# Jika notebook dijalankan ulang di Colab, pakai models/requirements_deploy.txt dari paket baru.
--r models/requirements_deploy.txt
+scikit-learn==1.9.1
+pandas
+numpy
+joblib
+fastapi
+uvicorn
+pytest
+httpx
