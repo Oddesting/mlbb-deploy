@@ -1,0 +1,1561 @@
+{
+ "elo_awal": 1500.0,
+ "k_elo": 24,
+ "prior_hero": 10,
+ "role_list": [
+  "Marksman",
+  "Mage",
+  "Fighter",
+  "Tank",
+  "Assassin",
+  "Support"
+ ],
+ "stat_list": [
+  "hp",
+  "phys_dmg",
+  "phys_def",
+  "mag_def",
+  "move_spd"
+ ],
+ "teams": {
+  "AURA Fire": {
+   "elo": 1513.89,
+   "form5": 0.6,
+   "menang": 20,
+   "kalah": 19,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Alter Ego",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Alter Ego",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "Geek Fam ID",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "Geek Fam ID",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "Geek Fam ID",
+     "hasil": "K"
+    }
+   ]
+  },
+  "Alter Ego": {
+   "elo": 1433.35,
+   "form5": 0.2,
+   "menang": 18,
+   "kalah": 23,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "AURA Fire",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "AURA Fire",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "RRQ Hoshi",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "RRQ Hoshi",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "RRQ Hoshi",
+     "hasil": "K"
+    }
+   ]
+  },
+  "Bigetron Alpha": {
+   "elo": 1649.87,
+   "form5": 0.8,
+   "menang": 28,
+   "kalah": 8,
+   "last5": [
+    {
+     "tgl": "2024-05-18",
+     "lawan": "ONIC",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "ONIC",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-12",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-12",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-12",
+     "lawan": "Rebellion Esports",
+     "hasil": "K"
+    }
+   ]
+  },
+  "Dewa United Esports": {
+   "elo": 1400.73,
+   "form5": 0.0,
+   "menang": 15,
+   "kalah": 25,
+   "last5": [
+    {
+     "tgl": "2024-05-17",
+     "lawan": "RRQ Hoshi",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "RRQ Hoshi",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-11",
+     "lawan": "Alter Ego",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-11",
+     "lawan": "Alter Ego",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-10",
+     "lawan": "Geek Fam ID",
+     "hasil": "K"
+    }
+   ]
+  },
+  "EVOS Glory": {
+   "elo": 1454.27,
+   "form5": 0.6,
+   "menang": 17,
+   "kalah": 26,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "ONIC",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "ONIC",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "ONIC",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    }
+   ]
+  },
+  "Geek Fam ID": {
+   "elo": 1532.45,
+   "form5": 0.6,
+   "menang": 22,
+   "kalah": 20,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Rebellion Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Rebellion Esports",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "AURA Fire",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "AURA Fire",
+     "hasil": "K"
+    }
+   ]
+  },
+  "ONIC": {
+   "elo": 1605.45,
+   "form5": 0.4,
+   "menang": 29,
+   "kalah": 12,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "EVOS Glory",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "EVOS Glory",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "EVOS Glory",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Bigetron Alpha",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Bigetron Alpha",
+     "hasil": "K"
+    }
+   ]
+  },
+  "RRQ Hoshi": {
+   "elo": 1469.97,
+   "form5": 0.8,
+   "menang": 17,
+   "kalah": 22,
+   "last5": [
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Alter Ego",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Alter Ego",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "Alter Ego",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "Dewa United Esports",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-17",
+     "lawan": "Dewa United Esports",
+     "hasil": "M"
+    }
+   ]
+  },
+  "Rebellion Esports": {
+   "elo": 1440.02,
+   "form5": 0.2,
+   "menang": 15,
+   "kalah": 26,
+   "last5": [
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Geek Fam ID",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Geek Fam ID",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-19",
+     "lawan": "Geek Fam ID",
+     "hasil": "M"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "EVOS Glory",
+     "hasil": "K"
+    },
+    {
+     "tgl": "2024-05-18",
+     "lawan": "EVOS Glory",
+     "hasil": "K"
+    }
+   ]
+  }
+ },
+ "heroes": {
+  "Miya": {
+   "hp": 2524.0,
+   "phys_dmg": 100.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Balmond": {
+   "hp": 2736.0,
+   "phys_dmg": 119.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Saber": {
+   "hp": 2599.0,
+   "phys_dmg": 118.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 0,
+   "w": 0
+  },
+  "Alice": {
+   "hp": 2573.0,
+   "phys_dmg": 114.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 3,
+   "w": 3
+  },
+  "Nana": {
+   "hp": 2501.0,
+   "phys_dmg": 115.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Mage",
+   "n": 9,
+   "w": 3
+  },
+  "Tigreal": {
+   "hp": 2690.0,
+   "phys_dmg": 112.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 21,
+   "w": 13
+  },
+  "Alucard": {
+   "hp": 2621.0,
+   "phys_dmg": 123.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Karina": {
+   "hp": 2633.0,
+   "phys_dmg": 121.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 1,
+   "w": 0
+  },
+  "Akai": {
+   "hp": 2769.0,
+   "phys_dmg": 115.0,
+   "phys_def": 24.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 29,
+   "w": 10
+  },
+  "Franco": {
+   "hp": 2709.0,
+   "phys_dmg": 116.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 11,
+   "w": 7
+  },
+  "Bane": {
+   "hp": 2559.0,
+   "phys_dmg": 117.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Bruno": {
+   "hp": 2522.0,
+   "phys_dmg": 140.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 40,
+   "w": 17
+  },
+  "Clint": {
+   "hp": 2530.0,
+   "phys_dmg": 115.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 4,
+   "w": 1
+  },
+  "Rafaela": {
+   "hp": 2441.0,
+   "phys_dmg": 117.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Support",
+   "n": 3,
+   "w": 0
+  },
+  "Eudora": {
+   "hp": 2524.0,
+   "phys_dmg": 112.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Zilong": {
+   "hp": 2689.0,
+   "phys_dmg": 123.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 265.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Fanny": {
+   "hp": 2526.0,
+   "phys_dmg": 126.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 265.0,
+   "role": "Assassin",
+   "n": 15,
+   "w": 7
+  },
+  "Layla": {
+   "hp": 2500.0,
+   "phys_dmg": 125.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Minotaur": {
+   "hp": 2859.0,
+   "phys_dmg": 123.0,
+   "phys_def": 18.0,
+   "mag_def": 10.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 53,
+   "w": 29
+  },
+  "Lolita": {
+   "hp": 2579.0,
+   "phys_dmg": 115.0,
+   "phys_def": 27.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Support",
+   "n": 3,
+   "w": 2
+  },
+  "Hayabusa": {
+   "hp": 2429.0,
+   "phys_dmg": 117.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 1,
+   "w": 1
+  },
+  "Freya": {
+   "hp": 2801.0,
+   "phys_dmg": 109.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 2,
+   "w": 0
+  },
+  "Gord": {
+   "hp": 2478.0,
+   "phys_dmg": 110.0,
+   "phys_def": 13.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 15,
+   "w": 11
+  },
+  "Natalia": {
+   "hp": 2639.0,
+   "phys_dmg": 121.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 5,
+   "w": 3
+  },
+  "Kagura": {
+   "hp": 2556.0,
+   "phys_dmg": 118.0,
+   "phys_def": 19.0,
+   "mag_def": 10.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Chou": {
+   "hp": 2708.0,
+   "phys_dmg": 121.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 16,
+   "w": 10
+  },
+  "Sun": {
+   "hp": 2758.0,
+   "phys_dmg": 114.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Alpha": {
+   "hp": 2646.0,
+   "phys_dmg": 121.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 8,
+   "w": 4
+  },
+  "Ruby": {
+   "hp": 2646.0,
+   "phys_dmg": 121.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 53,
+   "w": 22
+  },
+  "Yi Sun-shin": {
+   "hp": 2570.0,
+   "phys_dmg": 100.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Assassin",
+   "n": 0,
+   "w": 0
+  },
+  "Moskov": {
+   "hp": 2455.0,
+   "phys_dmg": 125.0,
+   "phys_def": 16.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 20,
+   "w": 16
+  },
+  "Johnson": {
+   "hp": 2809.0,
+   "phys_dmg": 120.0,
+   "phys_def": 27.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Tank",
+   "n": 1,
+   "w": 0
+  },
+  "Cyclops": {
+   "hp": 2521.0,
+   "phys_dmg": 112.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Estes": {
+   "hp": 2221.0,
+   "phys_dmg": 120.0,
+   "phys_def": 13.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Support",
+   "n": 2,
+   "w": 0
+  },
+  "Hilda": {
+   "hp": 2789.0,
+   "phys_dmg": 123.0,
+   "phys_def": 24.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 1,
+   "w": 0
+  },
+  "Aurora": {
+   "hp": 2501.0,
+   "phys_dmg": 110.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Lapu-Lapu": {
+   "hp": 2628.0,
+   "phys_dmg": 119.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 31,
+   "w": 21
+  },
+  "Vexana": {
+   "hp": 2481.0,
+   "phys_dmg": 112.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Mage",
+   "n": 63,
+   "w": 34
+  },
+  "Roger": {
+   "hp": 2730.0,
+   "phys_dmg": 128.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Fighter",
+   "n": 60,
+   "w": 29
+  },
+  "Karrie": {
+   "hp": 2578.0,
+   "phys_dmg": 120.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 62,
+   "w": 25
+  },
+  "Gatotkaca": {
+   "hp": 2629.0,
+   "phys_dmg": 128.0,
+   "phys_def": 10.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 0,
+   "w": 0
+  },
+  "Harley": {
+   "hp": 2501.0,
+   "phys_dmg": 114.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Assassin",
+   "n": 0,
+   "w": 0
+  },
+  "Irithel": {
+   "hp": 2540.0,
+   "phys_dmg": 118.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Marksman",
+   "n": 3,
+   "w": 0
+  },
+  "Grock": {
+   "hp": 2819.0,
+   "phys_dmg": 135.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 38,
+   "w": 17
+  },
+  "Argus": {
+   "hp": 2628.0,
+   "phys_dmg": 100.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 1,
+   "w": 1
+  },
+  "Odette": {
+   "hp": 2491.0,
+   "phys_dmg": 105.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 3,
+   "w": 2
+  },
+  "Lancelot": {
+   "hp": 2549.0,
+   "phys_dmg": 124.0,
+   "phys_def": 16.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 3,
+   "w": 2
+  },
+  "Diggie": {
+   "hp": 2468.0,
+   "phys_dmg": 115.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Support",
+   "n": 2,
+   "w": 1
+  },
+  "Hylos": {
+   "hp": 2909.0,
+   "phys_dmg": 105.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 0,
+   "w": 0
+  },
+  "Zhask": {
+   "hp": 2401.0,
+   "phys_dmg": 107.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Helcurt": {
+   "hp": 2599.0,
+   "phys_dmg": 121.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Assassin",
+   "n": 4,
+   "w": 2
+  },
+  "Pharsa": {
+   "hp": 2421.0,
+   "phys_dmg": 109.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 5,
+   "w": 2
+  },
+  "Lesley": {
+   "hp": 2490.0,
+   "phys_dmg": 140.0,
+   "phys_def": 14.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 1,
+   "w": 0
+  },
+  "Jawhead": {
+   "hp": 2658.0,
+   "phys_dmg": 119.0,
+   "phys_def": 24.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Angela": {
+   "hp": 2421.0,
+   "phys_dmg": 115.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Support",
+   "n": 51,
+   "w": 26
+  },
+  "Gusion": {
+   "hp": 2578.0,
+   "phys_dmg": 119.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 1,
+   "w": 1
+  },
+  "Valir": {
+   "hp": 2516.0,
+   "phys_dmg": 105.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Martis": {
+   "hp": 2738.0,
+   "phys_dmg": 128.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 10,
+   "w": 3
+  },
+  "Uranus": {
+   "hp": 2489.0,
+   "phys_dmg": 115.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Tank",
+   "n": 2,
+   "w": 1
+  },
+  "Hanabi": {
+   "hp": 2510.0,
+   "phys_dmg": 105.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Chang'e": {
+   "hp": 2301.0,
+   "phys_dmg": 115.0,
+   "phys_def": 16.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Kaja": {
+   "hp": 2609.0,
+   "phys_dmg": 120.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 270.0,
+   "role": "Support",
+   "n": 13,
+   "w": 7
+  },
+  "Selena": {
+   "hp": 2401.0,
+   "phys_dmg": 110.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Assassin",
+   "n": 6,
+   "w": 4
+  },
+  "Aldous": {
+   "hp": 2718.0,
+   "phys_dmg": 129.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Claude": {
+   "hp": 2370.0,
+   "phys_dmg": 97.0,
+   "phys_def": 14.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 71,
+   "w": 37
+  },
+  "Vale": {
+   "hp": 2401.0,
+   "phys_dmg": 115.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Leomord": {
+   "hp": 2738.0,
+   "phys_dmg": 126.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Lunox": {
+   "hp": 2621.0,
+   "phys_dmg": 115.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 4,
+   "w": 1
+  },
+  "Hanzo": {
+   "hp": 2594.0,
+   "phys_dmg": 108.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 2,
+   "w": 0
+  },
+  "Belerick": {
+   "hp": 2569.0,
+   "phys_dmg": 110.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Tank",
+   "n": 0,
+   "w": 0
+  },
+  "Kimmy": {
+   "hp": 2450.0,
+   "phys_dmg": 90.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Thamuz": {
+   "hp": 2758.0,
+   "phys_dmg": 107.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Fighter",
+   "n": 8,
+   "w": 3
+  },
+  "Harith": {
+   "hp": 2701.0,
+   "phys_dmg": 114.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 23,
+   "w": 14
+  },
+  "Minsitthar": {
+   "hp": 2698.0,
+   "phys_dmg": 121.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 1,
+   "w": 0
+  },
+  "Kadita": {
+   "hp": 2491.0,
+   "phys_dmg": 105.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 7,
+   "w": 5
+  },
+  "Faramis": {
+   "hp": 2543.0,
+   "phys_dmg": 118.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Support",
+   "n": 46,
+   "w": 21
+  },
+  "Badang": {
+   "hp": 2708.0,
+   "phys_dmg": 111.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Khufra": {
+   "hp": 2770.0,
+   "phys_dmg": 117.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Tank",
+   "n": 3,
+   "w": 1
+  },
+  "Granger": {
+   "hp": 2370.0,
+   "phys_dmg": 100.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Guinevere": {
+   "hp": 2528.0,
+   "phys_dmg": 126.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 9,
+   "w": 7
+  },
+  "Esmeralda": {
+   "hp": 2573.0,
+   "phys_dmg": 114.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 1,
+   "w": 0
+  },
+  "Terizla": {
+   "hp": 2728.0,
+   "phys_dmg": 129.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Fighter",
+   "n": 43,
+   "w": 22
+  },
+  "X.Borg": {
+   "hp": 918.0,
+   "phys_dmg": 117.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 38,
+   "w": 21
+  },
+  "Ling": {
+   "hp": 2578.0,
+   "phys_dmg": 125.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 10,
+   "w": 5
+  },
+  "Dyrroth": {
+   "hp": 2758.0,
+   "phys_dmg": 117.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 265.0,
+   "role": "Fighter",
+   "n": 10,
+   "w": 4
+  },
+  "Lylia": {
+   "hp": 2501.0,
+   "phys_dmg": 113.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Mage",
+   "n": 12,
+   "w": 5
+  },
+  "Baxia": {
+   "hp": 2769.0,
+   "phys_dmg": 125.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Tank",
+   "n": 69,
+   "w": 31
+  },
+  "Masha": {
+   "hp": 2043.0,
+   "phys_dmg": 91.0,
+   "phys_def": 10.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Fighter",
+   "n": 8,
+   "w": 4
+  },
+  "Wanwan": {
+   "hp": 2540.0,
+   "phys_dmg": 95.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Silvanna": {
+   "hp": 2868.0,
+   "phys_dmg": 126.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Cecilion": {
+   "hp": 2456.0,
+   "phys_dmg": 105.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Mage",
+   "n": 0,
+   "w": 0
+  },
+  "Carmilla": {
+   "hp": 2528.0,
+   "phys_dmg": 126.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Support",
+   "n": 7,
+   "w": 2
+  },
+  "Atlas": {
+   "hp": 2819.0,
+   "phys_dmg": 135.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Tank",
+   "n": 0,
+   "w": 0
+  },
+  "Popol and Kupa": {
+   "hp": 2425.0,
+   "phys_dmg": 95.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Marksman",
+   "n": 0,
+   "w": 0
+  },
+  "Yu Zhong": {
+   "hp": 2698.0,
+   "phys_dmg": 129.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Fighter",
+   "n": 47,
+   "w": 21
+  },
+  "Luo Yi": {
+   "hp": 2601.0,
+   "phys_dmg": 107.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Mage",
+   "n": 25,
+   "w": 15
+  },
+  "Benedetta": {
+   "hp": 2569.0,
+   "phys_dmg": 113.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Assassin",
+   "n": 14,
+   "w": 7
+  },
+  "Khaleed": {
+   "hp": 2778.0,
+   "phys_dmg": 109.0,
+   "phys_def": 23.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Fighter",
+   "n": 4,
+   "w": 0
+  },
+  "Barats": {
+   "hp": 2559.0,
+   "phys_dmg": 135.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 268.0,
+   "role": "Tank",
+   "n": 85,
+   "w": 40
+  },
+  "Brody": {
+   "hp": 2490.0,
+   "phys_dmg": 105.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 253.0,
+   "role": "Marksman",
+   "n": 21,
+   "w": 12
+  },
+  "Yve": {
+   "hp": 2651.0,
+   "phys_dmg": 115.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Mage",
+   "n": 8,
+   "w": 4
+  },
+  "Mathilda": {
+   "hp": 2561.0,
+   "phys_dmg": 120.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 252.0,
+   "role": "Support",
+   "n": 35,
+   "w": 17
+  },
+  "Paquito": {
+   "hp": 2798.0,
+   "phys_dmg": 121.0,
+   "phys_def": 22.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 45,
+   "w": 23
+  },
+  "Gloo": {
+   "hp": 2819.0,
+   "phys_dmg": 120.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Tank",
+   "n": 6,
+   "w": 3
+  },
+  "Beatrix": {
+   "hp": 2550.0,
+   "phys_dmg": 102.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 257.0,
+   "role": "Marksman",
+   "n": 8,
+   "w": 4
+  },
+  "Phoveus": {
+   "hp": 2828.0,
+   "phys_dmg": 132.0,
+   "phys_def": 25.0,
+   "mag_def": 15.0,
+   "move_spd": 252.0,
+   "role": "Fighter",
+   "n": 2,
+   "w": 1
+  },
+  "Natan": {
+   "hp": 2530.0,
+   "phys_dmg": 115.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 245.0,
+   "role": "Marksman",
+   "n": 41,
+   "w": 24
+  },
+  "Aulus": {
+   "hp": 2758.0,
+   "phys_dmg": 90.0,
+   "phys_def": 24.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Aamon": {
+   "hp": 2614.0,
+   "phys_dmg": 115.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Assassin",
+   "n": 0,
+   "w": 0
+  },
+  "Valentina": {
+   "hp": 2701.0,
+   "phys_dmg": 115.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 76,
+   "w": 36
+  },
+  "Edith": {
+   "hp": 2549.0,
+   "phys_dmg": 110.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 255.0,
+   "role": "Tank",
+   "n": 10,
+   "w": 5
+  },
+  "Floryn": {
+   "hp": 2401.0,
+   "phys_dmg": 119.0,
+   "phys_def": 12.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Support",
+   "n": 15,
+   "w": 7
+  },
+  "Yin": {
+   "hp": 2578.0,
+   "phys_dmg": 109.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 252.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Melissa": {
+   "hp": 2460.0,
+   "phys_dmg": 123.0,
+   "phys_def": 18.0,
+   "mag_def": 15.0,
+   "move_spd": 248.0,
+   "role": "Marksman",
+   "n": 1,
+   "w": 1
+  },
+  "Xavier": {
+   "hp": 2616.0,
+   "phys_dmg": 111.0,
+   "phys_def": 15.0,
+   "mag_def": 15.0,
+   "move_spd": 250.0,
+   "role": "Mage",
+   "n": 3,
+   "w": 2
+  },
+  "Julian": {
+   "hp": 2878.0,
+   "phys_dmg": 128.0,
+   "phys_def": 24.0,
+   "mag_def": 15.0,
+   "move_spd": 262.0,
+   "role": "Fighter",
+   "n": 0,
+   "w": 0
+  },
+  "Fredrinn": {
+   "hp": 2709.0,
+   "phys_dmg": 125.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 107,
+   "w": 68
+  },
+  "Joy": {
+   "hp": 2678.0,
+   "phys_dmg": 119.0,
+   "phys_def": 20.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 5,
+   "w": 3
+  },
+  "Novaria": {
+   "hp": 2401.0,
+   "phys_dmg": 115.0,
+   "phys_def": 12.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Mage",
+   "n": 62,
+   "w": 31
+  },
+  "Arlott": {
+   "hp": 2628.0,
+   "phys_dmg": 120.0,
+   "phys_def": 21.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 68,
+   "w": 31
+  },
+  "Ixia": {
+   "hp": 2620.0,
+   "phys_dmg": 100.0,
+   "phys_def": 17.0,
+   "mag_def": 15.0,
+   "move_spd": 240.0,
+   "role": "Marksman",
+   "n": 5,
+   "w": 1
+  },
+  "Nolan": {
+   "hp": 2549.0,
+   "phys_dmg": 124.0,
+   "phys_def": 16.0,
+   "mag_def": 15.0,
+   "move_spd": 260.0,
+   "role": "Assassin",
+   "n": 14,
+   "w": 5
+  },
+  "Cici": {
+   "hp": 2609.0,
+   "phys_dmg": 129.0,
+   "phys_def": 18.0,
+   "mag_def": 10.0,
+   "move_spd": 260.0,
+   "role": "Fighter",
+   "n": 39,
+   "w": 17
+  },
+  "Chip": {
+   "hp": 2578.0,
+   "phys_dmg": 117.0,
+   "phys_def": 19.0,
+   "mag_def": 15.0,
+   "move_spd": 252.0,
+   "role": "Support",
+   "n": 17,
+   "w": 7
+  }
+ }
+}

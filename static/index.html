@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prediksi Pemenang MPL ID Season 13</title>
+<style>
+  :root {
+    --bg: #eef1f7;
+    --surface: #ffffff;
+    --ink: #141a33;
+    --muted: #5d6685;
+    --line: #d5dae6;
+    --a: #2b4bff;
+    --a-soft: #e4e9ff;
+    --b: #ff8a00;
+    --b-soft: #fff0dc;
+    --win: #1f9d63;
+    --lose: #d6455d;
+    --head: "Bahnschrift", "Arial Narrow", "Segoe UI", system-ui, sans-serif;
+    --body: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--body); }
+  main { max-width: 980px; margin: 0 auto; padding: 28px 18px 64px; }
+  h1, h2, h3 { font-family: var(--head); letter-spacing: 0; margin: 0; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.05; font-weight: 700; }
+  h2 { font-size: 22px; font-weight: 700; }
+  .lead { color: var(--muted); max-width: 60ch; margin: 10px 0 0; }
+
+  .step { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; margin-top: 20px; }
+  .step > header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; }
+  .step .no { font: 700 15px var(--head); color: var(--muted); border: 1px solid var(--line); border-radius: 999px; min-width: 28px; height: 28px; display: inline-grid; place-items: center; }
+  .hint { color: var(--muted); font-size: 14px; margin: 0; }
+
+  .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .presets button { font: inherit; font-size: 14px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; cursor: pointer; color: var(--ink); }
+  .presets button:hover { border-color: var(--ink); }
+
+  .versus { display: grid; grid-template-columns: 1fr auto 1fr; gap: 14px; align-items: end; }
+  .versus .vs { font: 700 18px var(--head); color: var(--muted); padding-bottom: 12px; }
+  label { display: block; font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+  select { width: 100%; font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  select:focus-visible, button:focus-visible { outline: 3px solid #8aa0ff; outline-offset: 2px; }
+
+  .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .side { border-top: 5px solid var(--a); border-radius: 8px; background: var(--bg); padding: 16px; min-width: 0; }
+  .side.b { border-top-color: var(--b); }
+  .side .nama { font: 700 22px var(--head); }
+  .rec { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--muted); font-size: 14px; margin: 4px 0 12px; }
+  .rec strong { color: var(--ink); }
+  .form { display: flex; gap: 6px; margin-bottom: 10px; }
+  .chip { width: 26px; height: 26px; border-radius: 6px; display: inline-grid; place-items: center; font: 700 13px var(--head); color: #fff; }
+  .chip.M { background: var(--win); }
+  .chip.K { background: var(--lose); }
+  .laga { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+  .laga li { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-top: 1px solid var(--line); }
+  .laga li span:first-child { color: var(--muted); }
+  .kosong { color: var(--muted); font-size: 14px; }
+
+  .picks { display: grid; gap: 8px; }
+  .pick { display: grid; grid-template-columns: 1fr; gap: 2px; }
+  .pick .role { font-size: 12px; color: var(--muted); min-height: 16px; }
+
+  .aksi { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 4px; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; }
+  legend { font-size: 14px; color: var(--muted); padding: 0; margin-bottom: 4px; }
+  fieldset label { display: inline-flex; align-items: center; gap: 6px; margin: 0; color: var(--ink); font-size: 15px; }
+  .btn { font: 700 16px var(--head); background: var(--ink); color: #fff; border: 0; border-radius: 8px; padding: 12px 22px; cursor: pointer; }
+  .btn:disabled { background: #aab0c4; cursor: not-allowed; }
+  .error { color: var(--lose); margin: 12px 0 0; min-height: 1.4em; font-size: 15px; }
+
+  #hasil[hidden] { display: none; }
+  .verdict { font: 700 clamp(24px, 4vw, 34px)/1.15 var(--head); margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 18px; }
+  .bar { display: flex; height: 54px; border-radius: 8px; overflow: hidden; background: var(--line); }
+  .bar > div { display: flex; align-items: center; padding: 0 14px; color: #fff; font: 700 20px var(--head); transition: width .7s cubic-bezier(.2,.7,.2,1); white-space: nowrap; overflow: hidden; }
+  .bar .pa { background: var(--a); justify-content: flex-start; }
+  .bar .pb { background: var(--b); justify-content: flex-end; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 15px; }
+  th, td { text-align: left; padding: 9px 8px; border-top: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 14px; }
+  td.unggul { font-weight: 700; }
+  td.unggul.a { color: var(--a); }
+  td.unggul.b { color: #b45f00; }
+  .tebakan { margin: 20px 0 0; padding: 12px 14px; border-radius: 8px; background: var(--bg); }
+  .catatan { color: var(--muted); font-size: 14px; margin: 18px 0 0; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 26px; }
+
+  @media (max-width: 720px) {
+    .versus, .sides { grid-template-columns: 1fr; }
+    .versus .vs { padding: 0; }
+    .step { padding: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .bar > div { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prediksi Pemenang<br>MPL Indonesia Season 13</h1>
+  <p class="lead">Pilih dua tim dan susun lima hero untuk masing-masing tim. Model memperkirakan peluang menang kedua tim.</p>
+
+  <section class="step" aria-labelledby="s1">
+    <header><span class="no">1</span><h2 id="s1">Pilih tim</h2></header>
+    <div class="presets" id="presets" aria-label="Contoh draft dari data"></div>
+    <div class="versus">
+      <div><label for="timA">Tim A</label><select id="timA"></select></div>
+      <div class="vs" aria-hidden="true">vs</div>
+      <div><label for="timB">Tim B</label><select id="timB"></select></div>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="s2">
+    <header><span class="no">2</span><h2 id="s2">Performa dan susun draft</h2></header>
+    <div class="sides">
+      <div class="side a" id="sideA"></div>
+      <div class="side b" id="sideB"></div>
+    </div>
+  </section>
+
+  <section class="step" aria-labelledby="s3">
+    <header><span class="no">3</span><h2 id="s3">Prediksi</h2></header>
+    <div class="aksi">
+      <fieldset>
+        <legend>Tebakanmu (opsional)</legend>
+        <label><input type="radio" name="tebak" value="a"> Tim A menang</label>
+        <label><input type="radio" name="tebak" value="b"> Tim B menang</label>
+      </fieldset>
+      <button class="btn" id="hitung" disabled>Hitung prediksi</button>
+    </div>
+    <p class="error" id="error" role="alert"></p>
+
+    <div id="hasil" hidden aria-live="polite">
+      <h3 class="verdict" id="verdict"></h3>
+      <p class="sub" id="sub"></p>
+      <div class="bar" role="img" id="bar"><div class="pa" id="pa"></div><div class="pb" id="pb"></div></div>
+      <div class="bar-label"><span id="lblA"></span><span id="lblB"></span></div>
+      <table>
+        <thead><tr><th>Perbandingan</th><th id="thA"></th><th id="thB"></th><th>Unggul</th></tr></thead>
+        <tbody id="faktor"></tbody>
+      </table>
+      <p class="tebakan" id="tebakan" hidden></p>
+      <p class="catatan" id="catatan"></p>
+    </div>
+  </section>
+
+  <footer id="footer"></footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const JUMLAH = 5;
+let META = null;
+
+function el(tag, attrs = {}, children = []) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "text") n.textContent = v;
+    else if (k === "class") n.className = v;
+    else n.setAttribute(k, v);
+  }
+  children.forEach((c) => n.append(c));
+  return n;
+}
+
+async function init() {
+  try {
+    const r = await fetch("/meta");
+    if (!r.ok) throw new Error((await r.json()).detail || r.statusText);
+    META = await r.json();
+  } catch (e) {
+    $("error").textContent = "Data tidak bisa dimuat: " + e.message;
+    return;
+  }
+  const tims = Object.keys(META.teams).sort();
+  for (const sel of [$("timA"), $("timB")]) {
+    tims.forEach((t) => sel.append(el("option", { value: t, text: t })));
+  }
+  $("timA").value = tims[0];
+  $("timB").value = tims[1];
+
+  buildSide("A"); buildSide("B");
+  const contoh = el("span", { class: "hint", text: "Isi cepat dari data:" });
+  $("presets").append(contoh);
+  const sudah = new Set();
+  META.contoh.filter((c) => {
+    const k = [c.tim_a, c.tim_b].sort().join("|");
+    if (sudah.has(k)) return false;
+    sudah.add(k); return true;
+  }).slice(0, 3).forEach((c) => {
+    const b = el("button", { type: "button", text: c.tim_a + " vs " + c.tim_b });
+    b.addEventListener("click", () => isiContoh(c));
+    $("presets").append(b);
+  });
+
+  $("timA").addEventListener("change", refresh);
+  $("timB").addEventListener("change", refresh);
+  $("hitung").addEventListener("click", hitung);
+  refresh();
+
+  const m = META.metrics_test, b = META.metrics_baseline_elo;
+  if (m) {
+    $("footer").textContent =
+      `Model dilatih dari ${META.jumlah_game} game musim reguler. Akurasi pada data uji ${(m.accuracy * 100).toFixed(0)}%` +
+      (b ? `, pembanding (tim dengan Elo lebih tinggi menang) ${(b.accuracy * 100).toFixed(0)}%.` : ".") +
+      " Data uji hanya sekitar 46 game, jadi anggap hasilnya sebagai perkiraan kasar.";
+  }
+}
+
+function buildSide(kode) {
+  const side = $("side" + kode);
+  side.replaceChildren(
+    el("div", { class: "nama", id: "nama" + kode }),
+    el("div", { class: "rec", id: "rec" + kode }),
+    el("div", { class: "form", id: "form" + kode }),
+    el("ul", { class: "laga", id: "laga" + kode }),
+    el("h3", { text: "Draft", style: "font-size:17px;margin:16px 0 8px" }),
+    el("div", { class: "picks", id: "picks" + kode }),
+  );
+  const picks = $("picks" + kode);
+  for (let i = 0; i < JUMLAH; i++) {
+    const sel = el("select", { "data-side": kode, "aria-label": `Hero ${i + 1} tim ${kode}` });
+    sel.append(el("option", { value: "", text: `Pilih hero ${i + 1}` }));
+    ["Fighter", "Mage", "Marksman", "Tank", "Assassin", "Support"].forEach((role) => {
+      const g = el("optgroup", { label: role });
+      META.heroes.filter((h) => h.role === role).forEach((h) => g.append(el("option", { value: h.nama, text: h.nama })));
+      if (g.children.length) sel.append(g);
+    });
+    const role = el("span", { class: "role" });
+    sel.addEventListener("change", () => { role.textContent = roleOf(sel.value); refresh(); });
+    picks.append(el("div", { class: "pick" }, [sel, role]));
+  }
+}
+
+const roleOf = (nama) => (META.heroes.find((h) => h.nama === nama) || {}).role || "";
+const pilihan = (kode) => [...document.querySelectorAll(`#picks${kode} select`)];
+
+function renderTim(kode, tim) {
+  const t = META.teams[tim];
+  $("nama" + kode).textContent = tim;
+  const rec = $("rec" + kode); rec.replaceChildren();
+  [["Rekor", `${t.menang}-${t.kalah}`], ["Elo", Math.round(t.elo)], ["Form 5", `${Math.round(t.form5 * 100)}%`]].forEach(([k, v]) =>
+    rec.append(el("span", {}, [k + " ", el("strong", { text: String(v) })])));
+  const form = $("form" + kode); form.replaceChildren();
+  t.last5.forEach((g) => form.append(el("span", { class: "chip " + g.hasil, text: g.hasil, title: `${g.tgl} vs ${g.lawan}` })));
+  const ul = $("laga" + kode); ul.replaceChildren();
+  t.last5.forEach((g) => ul.append(el("li", {}, [el("span", { text: g.tgl }), el("span", { text: "vs " + g.lawan })])));
+}
+
+function refresh() {
+  renderTim("A", $("timA").value);
+  renderTim("B", $("timB").value);
+  // hero yang sudah dipilih tidak bisa dipilih lagi di tempat lain
+  const dipakai = new Set([...pilihan("A"), ...pilihan("B")].map((s) => s.value).filter(Boolean));
+  [...pilihan("A"), ...pilihan("B")].forEach((sel) => {
+    sel.querySelectorAll("option").forEach((o) => { o.disabled = o.value !== "" && dipakai.has(o.value) && o.value !== sel.value; });
+  });
+  const lengkap = dipakai.size === JUMLAH * 2;
+  const beda = $("timA").value !== $("timB").value;
+  $("hitung").disabled = !(lengkap && beda);
+  $("error").textContent = !beda ? "Tim A dan tim B harus berbeda." : (!lengkap ? "Pilih lima hero untuk masing-masing tim." : "");
+  $("hasil").hidden = true;
+}
+
+function isiContoh(c) {
+  $("timA").value = c.tim_a; $("timB").value = c.tim_b;
+  pilihan("A").forEach((s, i) => { s.value = c.pick_a[i]; s.dispatchEvent(new Event("change")); });
+  pilihan("B").forEach((s, i) => { s.value = c.pick_b[i]; s.dispatchEvent(new Event("change")); });
+}
+
+async function hitung() {
+  $("error").textContent = "";
+  const body = {
+    tim_a: $("timA").value, tim_b: $("timB").value,
+    pick_a: pilihan("A").map((s) => s.value), pick_b: pilihan("B").map((s) => s.value),
+  };
+  $("hitung").disabled = true;
+  try {
+    const r = await fetch("/predict", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    const d = await r.json();
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : "Input tidak valid.");
+    tampil(d);
+  } catch (e) {
+    $("error").textContent = e.message;
+  } finally {
+    $("hitung").disabled = false;
+  }
+}
+
+function tampil(d) {
+  const pa = Math.round(d.proba_a * 100), pb = 100 - pa;
+  $("verdict").textContent = d.keyakinan === "hampir seimbang" ? "Pertandingan hampir seimbang" : `${d.tim_unggul} ${d.keyakinan}`;
+  $("sub").textContent = `Peluang menang ${d.tim_a} ${pa}%, ${d.tim_b} ${pb}%.`;
+  $("pa").style.width = "50%"; $("pb").style.width = "50%";
+  $("pa").textContent = pa + "%"; $("pb").textContent = pb + "%";
+  $("bar").setAttribute("aria-label", `${d.tim_a} ${pa} persen, ${d.tim_b} ${pb} persen`);
+  $("lblA").textContent = d.tim_a; $("lblB").textContent = d.tim_b;
+  $("thA").textContent = d.tim_a; $("thB").textContent = d.tim_b;
+  const tb = $("faktor"); tb.replaceChildren();
+  d.faktor.forEach((f) => {
+    const nama = f.unggul === "a" ? d.tim_a : f.unggul === "b" ? d.tim_b : "Seimbang";
+    tb.append(el("tr", {}, [el("td", { text: f.nama }), el("td", { text: f.tim_a }), el("td", { text: f.tim_b }),
+      el("td", { class: "unggul " + f.unggul, text: nama })]));
+  });
+  const tebak = document.querySelector("input[name=tebak]:checked");
+  const t = $("tebakan");
+  if (tebak) {
+    const sama = tebak.value === d.pemenang;
+    t.textContent = sama ? "Tebakanmu sama dengan pilihan model." : "Tebakanmu berbeda dari pilihan model.";
+    t.hidden = false;
+  } else { t.hidden = true; }
+  $("catatan").textContent = d.catatan;
+  $("hasil").hidden = false;
+  requestAnimationFrame(() => { $("pa").style.width = pa + "%"; $("pb").style.width = pb + "%"; });
+  $("hasil").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+}
+
+init();
+</script>
+</body>
+</html>

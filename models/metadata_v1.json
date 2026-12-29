@@ -1,0 +1,146 @@
+{
+  "eksperimen": "Logistic Regression {'clf__C': 0.01} | C. Elo + form + kekuatan hero",
+  "trained_in": "Lokal (sandbox)",
+  "trained_at": "2026-12-29 03:42",
+  "versions": {
+    "python": "3.12.3",
+    "python_sklearn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  },
+  "features": [
+    "elo_diff",
+    "form_diff",
+    "hero_wr_diff"
+  ],
+  "target": "y = tim A menang",
+  "dataset": {
+    "sumber": "Kaggle MPL Indonesia Season 13",
+    "game": 181,
+    "tim": 9,
+    "split": "kronologis 135 latih / 46 uji",
+    "refit_semua_data": true
+  },
+  "metrics_test": {
+    "accuracy": 0.6087,
+    "f1": 0.6087,
+    "roc_auc": 0.6493
+  },
+  "metrics_baseline_elo": {
+    "accuracy": 0.6304,
+    "f1": 0.6304,
+    "roc_auc": 0.6304
+  },
+  "metrics_cv": {
+    "auc": 0.5949,
+    "f1": 0.5385,
+    "acc": 0.537
+  },
+  "contoh_validasi": [
+    {
+      "input": {
+        "tim_a": "EVOS Glory",
+        "tim_b": "ONIC",
+        "pick_a": [
+          "Ruby",
+          "Lancelot",
+          "Luo Yi",
+          "Akai",
+          "Natan"
+        ],
+        "pick_b": [
+          "Thamuz",
+          "Fredrinn",
+          "Pharsa",
+          "Kadita",
+          "Claude"
+        ]
+      },
+      "proba_a": 0.420166
+    },
+    {
+      "input": {
+        "tim_a": "EVOS Glory",
+        "tim_b": "ONIC",
+        "pick_a": [
+          "Yu Zhong",
+          "Fredrinn",
+          "Vexana",
+          "Franco",
+          "Natan"
+        ],
+        "pick_b": [
+          "Cici",
+          "Akai",
+          "Valentina",
+          "Kadita",
+          "Claude"
+        ]
+      },
+      "proba_a": 0.419129
+    },
+    {
+      "input": {
+        "tim_a": "Rebellion Esports",
+        "tim_b": "Geek Fam ID",
+        "pick_a": [
+          "Yu Zhong",
+          "Baxia",
+          "Lunox",
+          "Kaja",
+          "Moskov"
+        ],
+        "pick_b": [
+          "Ruby",
+          "Fredrinn",
+          "Valentina",
+          "Angela",
+          "Claude"
+        ]
+      },
+      "proba_a": 0.416723
+    },
+    {
+      "input": {
+        "tim_a": "Geek Fam ID",
+        "tim_b": "Rebellion Esports",
+        "pick_a": [
+          "Masha",
+          "Fredrinn",
+          "Vexana",
+          "Minotaur",
+          "Harith"
+        ],
+        "pick_b": [
+          "Yu Zhong",
+          "Baxia",
+          "Lunox",
+          "Franco",
+          "Claude"
+        ]
+      },
+      "proba_a": 0.582535
+    },
+    {
+      "input": {
+        "tim_a": "Rebellion Esports",
+        "tim_b": "Geek Fam ID",
+        "pick_a": [
+          "Yu Zhong",
+          "Carmilla",
+          "Angela",
+          "Edith",
+          "Claude"
+        ],
+        "pick_b": [
+          "Barats",
+          "Fanny",
+          "Vexana",
+          "Franco",
+          "Natan"
+        ]
+      },
+      "proba_a": 0.417232
+    }
+  ]
+}
